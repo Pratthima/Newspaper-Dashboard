@@ -5,7 +5,7 @@ A modern and responsive **Digital News Dashboard** that displays the latest glob
 ## 🚀 Live Demo
 
 🔗 **Live Website:**
-pratthima.github.io/Newspaper-Dashbo
+  https://pratthima.github.io/Newspaper-Dashboard/
 
 ## 📌 Project Overview
 
