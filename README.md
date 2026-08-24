@@ -3,8 +3,6 @@
 A modern and responsive **Digital News Dashboard** that displays the latest global news using the **NewsAPI**. The project provides a clean, interactive interface where users can search for news and open complete articles from their original sources.
 
 ## 🚀 Live Demo
-
-🔗 **Live Website:**
   https://pratthima.github.io/Newspaper-Dashboard/
 
 ## 📌 Project Overview
